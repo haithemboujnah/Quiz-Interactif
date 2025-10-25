@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Informatique - Développement Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <section id="home-screen" class="screen active fade-in">
+            <header>
+                <h1>Quiz Développement Web</h1>
+                <p class="description">Testez vos connaissances en HTML, CSS, JavaScript et développement web</p>
+            </header>
+            <div class="home-content">
+                <div class="quiz-info">
+                    <div class="info-card">
+                        <h3>📋 20 Questions</h3>
+                        <p>HTML, CSS, JavaScript et concepts web</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>⏱️ 15 minutes</h3>
+                        <p>Timer configuré automatiquement</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🎯 Feedback détaillé</h3>
+                        <p>Explications pour chaque réponse</p>
+                    </div>
+                </div>
+                
+                <div class="difficulty-selection">
+                    <h3>🎯 Choisissez la difficulté</h3>
+                    <div class="difficulty-option selected" data-difficulty="20">
+                        <label>
+                            <input type="radio" name="difficulty" checked> 
+                            Expert (20 questions - 15 minutes)
+                        </label>
+                        <span class="difficulty-badge">Challenge</span>
+                    </div>
+                    <div class="difficulty-option" data-difficulty="15">
+                        <label>
+                            <input type="radio" name="difficulty"> 
+                            Intermédiaire (15 questions - 10 minutes)
+                        </label>
+                        <span class="difficulty-badge">Équilibre</span>
+                    </div>
+                    <div class="difficulty-option" data-difficulty="10">
+                        <label>
+                            <input type="radio" name="difficulty"> 
+                            Débutant (10 questions - 5 minutes)
+                        </label>
+                        <span class="difficulty-badge">Rapide</span>
+                    </div>
+                </div>
+
+                <button id="start-btn" class="start-btn">Commencer le quiz</button>
+            </div>
+        </section>
+
+        <section id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-container">
+                    <div class="question-counter">Question <span id="current-question">1</span>/<span id="total-questions">20</span></div>
+                    <div class="progress-bar">
+                        <div class="progress" id="progress-bar"></div>
+                    </div>
+                </div>
+                
+                <div class="timer-container">
+                    <div class="timer" id="timer">
+                        <span id="timer-minutes">15</span>:<span id="timer-seconds">00</span>
+                    </div>
+                    <div class="timer-label">Temps restant</div>
+                </div>
+            </div>
+            
+            <div class="question-container">
+                <h2 class="question" id="question-text"></h2>
+                <div class="options" id="options-container">
+                </div>
+            </div>
+
+            <div class="navigation">
+                <button id="prev-btn" class="nav-btn prev-btn" disabled>
+                    <span>←</span> Précédent
+                </button>
+                <button id="next-btn" class="nav-btn next-btn">
+                    Suivant <span>→</span>
+                </button>
+            </div>
+        </section>
+
+        <section id="results-screen" class="screen">
+            <header>
+                <h1>Résultats du Quiz</h1>
+                <p class="description" id="results-description"></p>
+            </header>
+            
+            <div class="score-container">
+                <div class="score-circle">
+                    <div class="score" id="final-score">0/20</div>
+                    <div class="score-percentage" id="score-percentage">0%</div>
+                </div>
+                <p class="score-message" id="score-message"></p>
+            </div>
+
+            <div class="feedback" id="feedback-container">
+            </div>
+
+            <div class="results-actions">
+                <button id="restart-btn" class="restart-btn">Recommencer le quiz</button>
+                <button id="home-btn" class="home-btn">Retour à l'accueil</button>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>Quiz Développement Web - Créé avec HTML5, CSS3 et JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
