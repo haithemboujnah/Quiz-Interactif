@@ -16,16 +16,16 @@
             <div class="home-content">
                 <div class="quiz-info">
                     <div class="info-card">
-                        <h3>📋 20 Questions</h3>
-                        <p>HTML, CSS, JavaScript et concepts web</p>
+                        <h3>📋 Questions variées</h3>
+                        <p>QCM, Vrai/Faux et questions chronométrées</p>
                     </div>
                     <div class="info-card">
-                        <h3>⏱️ 15 minutes</h3>
-                        <p>Timer configuré automatiquement</p>
+                        <h3>⏱️ Chronomètre par question</h3>
+                        <p>Pénalités pour réponses lentes</p>
                     </div>
                     <div class="info-card">
-                        <h3>🎯 Feedback détaillé</h3>
-                        <p>Explications pour chaque réponse</p>
+                        <h3>🏆 Classement</h3>
+                        <p>Sauvegarde des meilleurs scores</p>
                     </div>
                 </div>
                 
@@ -34,23 +34,29 @@
                     <div class="difficulty-option selected" data-difficulty="20">
                         <label>
                             <input type="radio" name="difficulty" checked> 
-                            Expert (20 questions - 15 minutes)
+                            Expert (20 questions - 30s par question)
                         </label>
                         <span class="difficulty-badge">Challenge</span>
                     </div>
                     <div class="difficulty-option" data-difficulty="15">
                         <label>
                             <input type="radio" name="difficulty"> 
-                            Intermédiaire (15 questions - 10 minutes)
+                            Intermédiaire (15 questions - 45s par question)
                         </label>
                         <span class="difficulty-badge">Équilibre</span>
                     </div>
                     <div class="difficulty-option" data-difficulty="10">
                         <label>
                             <input type="radio" name="difficulty"> 
-                            Débutant (10 questions - 5 minutes)
+                            Débutant (10 questions - 60s par question)
                         </label>
                         <span class="difficulty-badge">Rapide</span>
+                    </div>
+                </div>
+
+                <div class="leaderboard-section">
+                    <h3>🏆 Meilleurs Scores</h3>
+                    <div id="leaderboard" class="leaderboard">
                     </div>
                 </div>
 
@@ -69,13 +75,14 @@
                 
                 <div class="timer-container">
                     <div class="timer" id="timer">
-                        <span id="timer-minutes">15</span>:<span id="timer-seconds">00</span>
+                        <span id="timer-seconds">30</span>s
                     </div>
                     <div class="timer-label">Temps restant</div>
                 </div>
             </div>
             
             <div class="question-container">
+                <div class="question-type-badge" id="question-type-badge">QCM</div>
                 <h2 class="question" id="question-text"></h2>
                 <div class="options" id="options-container">
                 </div>
@@ -101,6 +108,20 @@
                 <div class="score-circle">
                     <div class="score" id="final-score">0/20</div>
                     <div class="score-percentage" id="score-percentage">0%</div>
+                </div>
+                <div class="time-score">
+                    <div class="time-score-item">
+                        <span class="label">Score final:</span>
+                        <span class="value" id="final-score-value">0</span>
+                    </div>
+                    <div class="time-score-item">
+                        <span class="label">Bonus temps:</span>
+                        <span class="value" id="time-bonus">0</span>
+                    </div>
+                    <div class="time-score-item total">
+                        <span class="label">Total:</span>
+                        <span class="value" id="total-score">0</span>
+                    </div>
                 </div>
                 <p class="score-message" id="score-message"></p>
             </div>

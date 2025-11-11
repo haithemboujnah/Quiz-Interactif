@@ -218,403 +218,704 @@ const quizData = [
         ],
         correctAnswer: 1,
         explanation: "Le box-model représente chaque élément HTML comme une boîte avec content, padding, border et margin."
+    },
+        {
+        question: "HTML est un langage de programmation.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 1,
+        type: "truefalse",
+        explanation: "Faux. HTML est un langage de balisage (Markup Language) utilisé pour structurer le contenu des pages web."
+    },
+    {
+        question: "CSS permet d'ajouter de l'interactivité aux pages web.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 1,
+        type: "truefalse",
+        explanation: "Faux. CSS sert à styliser et mettre en forme les pages web. C'est JavaScript qui ajoute l'interactivité."
+    },
+    {
+        question: "JavaScript peut s'exécuter côté serveur avec Node.js.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 0,
+        type: "truefalse",
+        explanation: "Vrai. Node.js permet d'exécuter JavaScript côté serveur, pas seulement dans le navigateur."
+    },
+    {
+        question: "Les variables déclarées avec 'const' ne peuvent jamais être modifiées.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 1,
+        type: "truefalse",
+        explanation: "Faux. Les variables 'const' ne peuvent pas être réassignées, mais les objets et tableaux peuvent être modifiés."
+    },
+    {
+        question: "Le responsive design utilise uniquement des media queries.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 1,
+        type: "truefalse",
+        explanation: "Faux. Le responsive design utilise aussi les unités flexibles (%, rem, em), les grilles CSS, et les images responsives."
+    },
+    {
+        question: "TypeScript est un sur-ensemble de JavaScript.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 0,
+        type: "truefalse",
+        explanation: "Vrai. TypeScript étend JavaScript en ajoutant le typage statique et d'autres fonctionnalités."
+    },
+    {
+        question: "React est un framework JavaScript.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 1,
+        type: "truefalse",
+        explanation: "Faux. React est une bibliothèque JavaScript, pas un framework complet comme Angular."
+    },
+    {
+        question: "Les Promises en JavaScript sont toujours asynchrones.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 0,
+        type: "truefalse",
+        explanation: "Vrai. Les Promises représentent des opérations asynchrones et sont toujours traitées de manière asynchrone."
+    },
+    {
+        question: "HTTP et HTTPS utilisent le même protocole de communication.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 1,
+        type: "truefalse",
+        explanation: "Faux. HTTPS est la version sécurisée de HTTP, utilisant SSL/TLS pour chiffrer les données."
+    },
+    {
+        question: "Les cookies peuvent stocker jusqu'à 5 Mo de données.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 1,
+        type: "truefalse",
+        explanation: "Faux. Les cookies sont limités à environ 4 Ko par domaine. Pour plus de stockage, on utilise localStorage ou sessionStorage."
+    },
+    {
+        question: "Python peut être utilisé pour le développement web backend.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 0,
+        type: "truefalse",
+        explanation: "Vrai. Python est couramment utilisé pour le backend avec des frameworks comme Django ou Flask."
+    },
+    {
+        question: "Git et GitHub sont la même chose.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 1,
+        type: "truefalse",
+        explanation: "Faux. Git est un système de contrôle de version, tandis que GitHub est une plateforme d'hébergement de repositories Git."
+    },
+    {
+        question: "Les Web Components sont natifs au navigateur.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 0,
+        type: "truefalse",
+        explanation: "Vrai. Les Web Components sont une suite de technologies natives (Custom Elements, Shadow DOM, HTML Templates) pour créer des composants réutilisables."
+    },
+    {
+        question: "JSON signifie JavaScript Object Notation.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 0,
+        type: "truefalse",
+        explanation: "Vrai. JSON est un format léger d'échange de données dérivé de la notation des objets JavaScript."
+    },
+    {
+        question: "CSS Grid et Flexbox sont mutuellement exclusifs.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 1,
+        type: "truefalse",
+        explanation: "Faux. On peut utiliser CSS Grid pour la disposition générale de la page et Flexbox pour l'alignement des composants internes."
+    },
+    {
+        question: "Les Progressive Web Apps (PWA) peuvent fonctionner hors-ligne.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 0,
+        type: "truefalse",
+        explanation: "Vrai. Les PWA utilisent les Service Workers pour mettre en cache les ressources et fonctionner sans connexion internet."
+    },
+    {
+        question: "MySQL est une base de données NoSQL.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 1,
+        type: "truefalse",
+        explanation: "Faux. MySQL est une base de données relationnelle (SQL), pas une base NoSQL."
+    },
+    {
+        question: "L'accessibilité web (a11y) est uniquement importante pour les personnes handicapées.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 1,
+        type: "truefalse",
+        explanation: "Faux. L'accessibilité bénéficie à tous les utilisateurs, y compris ceux avec des connexions lentes, des appareils anciens, ou des situations temporaires."
+    },
+    {
+        question: "Les fonctions fléchées (arrow functions) en JavaScript ont leur propre 'this'.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 1,
+        type: "truefalse",
+        explanation: "Faux. Les fonctions fléchées n'ont pas leur propre 'this', elles héritent du 'this' du contexte parent."
+    },
+    {
+        question: "WebAssembly permet d'exécuter du code compilé dans le navigateur.",
+        options: ["Vrai", "Faux"],
+        correctAnswer: 0,
+        type: "truefalse",
+        explanation: "Vrai. WebAssembly est un format binaire qui permet d'exécuter du code compilé (C++, Rust, etc.) dans le navigateur à haute performance."
     }
 ];
 
-let currentQuestionIndex = 0;
-let userAnswers = [];
-let score = 0;
-let selectedQuestions = [];
-let totalTime = 900; 
-
-let timer;
-let timeLeft;
-
-const homeScreen = document.getElementById('home-screen');
-const quizScreen = document.getElementById('quiz-screen');
-const resultsScreen = document.getElementById('results-screen');
-const startBtn = document.getElementById('start-btn');
-const prevBtn = document.getElementById('prev-btn');
-const nextBtn = document.getElementById('next-btn');
-const restartBtn = document.getElementById('restart-btn');
-const homeBtn = document.getElementById('home-btn');
-const questionText = document.getElementById('question-text');
-const optionsContainer = document.getElementById('options-container');
-const currentQuestionSpan = document.getElementById('current-question');
-const totalQuestionsSpan = document.getElementById('total-questions');
-const progressBar = document.getElementById('progress-bar');
-const finalScore = document.getElementById('final-score');
-const scorePercentage = document.getElementById('score-percentage');
-const scoreMessage = document.getElementById('score-message');
-const feedbackContainer = document.getElementById('feedback-container');
-const scoreCircle = document.querySelector('.score-circle');
-const timerElement = document.getElementById('timer');
-const timerMinutes = document.getElementById('timer-minutes');
-const timerSeconds = document.getElementById('timer-seconds');
-const resultsDescription = document.getElementById('results-description');
-
-const difficultySettings = {
-    '10': { time: 300, label: 'Débutant (10 questions - 5 minutes)' },
-    '15': { time: 600, label: 'Intermédiaire (15 questions - 10 minutes)' },
-    '20': { time: 900, label: 'Expert (20 questions - 15 minutes)' }
-};
-
-function initQuiz() {
-    startBtn.addEventListener('click', startQuiz);
-    prevBtn.addEventListener('click', showPreviousQuestion);
-    nextBtn.addEventListener('click', showNextQuestion);
-    restartBtn.addEventListener('click', restartQuiz);
-    homeBtn.addEventListener('click', goToHome);
-    
-    document.addEventListener('keydown', handleKeyboardNavigation);
-    
-    initDifficultyOptions();
-}
-
-function initDifficultyOptions() {
-    const difficultyOptions = document.querySelectorAll('.difficulty-option');
-    difficultyOptions.forEach(option => {
-        option.addEventListener('click', () => {
-            difficultyOptions.forEach(opt => opt.classList.remove('selected'));
-            option.classList.add('selected');
-        });
-    });
-}
-
-function getSelectedDifficulty() {
-    const selectedOption = document.querySelector('.difficulty-option.selected');
-    return selectedOption.getAttribute('data-difficulty');
-}
-
-function selectQuestions(difficulty) {
-    const questionCount = parseInt(difficulty);
-    const shuffled = [...quizData].sort(() => 0.5 - Math.random());
-    return shuffled.slice(0, questionCount);
-}
-
-function startQuiz() {
-    const difficulty = getSelectedDifficulty();
-    selectedQuestions = selectQuestions(difficulty);
-    totalTime = difficultySettings[difficulty].time;
-    
-    userAnswers = Array(selectedQuestions.length).fill(null);
-    currentQuestionIndex = 0;
-    
-    totalQuestionsSpan.textContent = selectedQuestions.length;
-    updateTimerDisplay();
-    
-    hideScreen(homeScreen);
-    showScreen(quizScreen);
-    showQuestion(currentQuestionIndex);
-    startTimer();
-}
-
-function showQuestion(index) {
-    const question = selectedQuestions[index];
-    questionText.textContent = question.question;
-    currentQuestionSpan.textContent = index + 1;
-    
-    optionsContainer.innerHTML = '';
-    
-    question.options.forEach((option, i) => {
-        const optionElement = document.createElement('button');
-        optionElement.className = 'option';
-        optionElement.textContent = option;
-        optionElement.setAttribute('data-index', i);
-        optionElement.setAttribute('tabindex', '0');
+class QuizManager {
+    constructor() {
+        this.currentQuestionIndex = 0;
+        this.userAnswers = [];
+        this.score = 0;
+        this.timeBonus = 0;
+        this.totalScore = 0;
+        this.selectedQuestions = [];
+        this.timePerQuestion = 30;
+        this.questionTimer = null;
+        this.timeLeft = 0;
+        this.showAnswers = false;
+        this.questionTimes = [];
+        this.startTime = null;
+        this.answerSelected = false;
         
-        if (userAnswers[index] !== null) {
-            if (i === question.correctAnswer) {
-                optionElement.classList.add('correct');
-            } else if (i === userAnswers[index] && i !== question.correctAnswer) {
-                optionElement.classList.add('incorrect');
+        this.homeScreen = document.getElementById('home-screen');
+        this.quizScreen = document.getElementById('quiz-screen');
+        this.resultsScreen = document.getElementById('results-screen');
+        this.startBtn = document.getElementById('start-btn');
+        this.prevBtn = document.getElementById('prev-btn');
+        this.nextBtn = document.getElementById('next-btn');
+        this.restartBtn = document.getElementById('restart-btn');
+        this.homeBtn = document.getElementById('home-btn');
+        this.questionText = document.getElementById('question-text');
+        this.optionsContainer = document.getElementById('options-container');
+        this.currentQuestionSpan = document.getElementById('current-question');
+        this.totalQuestionsSpan = document.getElementById('total-questions');
+        this.progressBar = document.getElementById('progress-bar');
+        this.finalScore = document.getElementById('final-score');
+        this.scorePercentage = document.getElementById('score-percentage');
+        this.scoreMessage = document.getElementById('score-message');
+        this.feedbackContainer = document.getElementById('feedback-container');
+        this.scoreCircle = document.querySelector('.score-circle');
+        this.timerElement = document.getElementById('timer');
+        this.timerSeconds = document.getElementById('timer-seconds');
+        this.resultsDescription = document.getElementById('results-description');
+        this.finalScoreValue = document.getElementById('final-score-value');
+        this.timeBonusElement = document.getElementById('time-bonus');
+        this.totalScoreElement = document.getElementById('total-score');
+        this.questionTypeBadge = document.getElementById('question-type-badge');
+        this.leaderboard = document.getElementById('leaderboard');
+        
+        this.difficultySettings = {
+            '10': { timePerQuestion: 60, label: 'Débutant (10 questions - 60s par question)' },
+            '15': { timePerQuestion: 45, label: 'Intermédiaire (15 questions - 45s par question)' },
+            '20': { timePerQuestion: 30, label: 'Expert (20 questions - 30s par question)' }
+        };
+        
+        this.init();
+    }
+    
+    init() {
+        this.startBtn.addEventListener('click', () => this.startQuiz());
+        this.prevBtn.addEventListener('click', () => this.showPreviousQuestion());
+        this.nextBtn.addEventListener('click', () => this.showNextQuestion());
+        this.restartBtn.addEventListener('click', () => this.restartQuiz());
+        this.homeBtn.addEventListener('click', () => this.goToHome());
+        
+        document.addEventListener('keydown', (e) => this.handleKeyboardNavigation(e));
+        
+        this.initDifficultyOptions();
+        this.loadLeaderboard();
+    }
+    
+    initDifficultyOptions() {
+        const difficultyOptions = document.querySelectorAll('.difficulty-option');
+        difficultyOptions.forEach(option => {
+            option.addEventListener('click', (e) => {
+                if (e.target.type !== 'radio') {
+                    const radio = option.querySelector('input[type="radio"]');
+                    radio.checked = true;
+                    
+                    difficultyOptions.forEach(opt => opt.classList.remove('selected'));
+                    option.classList.add('selected');
+                }
+            });
+            
+            const radio = option.querySelector('input[type="radio"]');
+            radio.addEventListener('change', () => {
+                if (radio.checked) {
+                    difficultyOptions.forEach(opt => opt.classList.remove('selected'));
+                    option.classList.add('selected');
+                }
+            });
+        });
+    }
+    
+    getSelectedDifficulty() {
+        const selectedOption = document.querySelector('.difficulty-option.selected');
+        return selectedOption.getAttribute('data-difficulty');
+    }
+    
+    selectQuestions(difficulty) {
+        const questionCount = parseInt(difficulty);
+        const shuffled = [...quizData].sort(() => 0.5 - Math.random());
+        return shuffled.slice(0, questionCount);
+    }
+    
+    startQuiz() {
+        const difficulty = this.getSelectedDifficulty();
+        this.selectedQuestions = this.selectQuestions(difficulty);
+        this.timePerQuestion = this.difficultySettings[difficulty].timePerQuestion;
+        
+        this.userAnswers = Array(this.selectedQuestions.length).fill(null);
+        this.questionTimes = Array(this.selectedQuestions.length).fill(0);
+        this.currentQuestionIndex = 0;
+        this.showAnswers = false;
+        this.answerSelected = false;
+        this.score = 0;
+        this.timeBonus = 0;
+        this.totalScore = 0;
+        this.startTime = Date.now();
+        
+        this.totalQuestionsSpan.textContent = this.selectedQuestions.length;
+        
+        this.hideScreen(this.homeScreen);
+        this.showScreen(this.quizScreen);
+        this.showQuestion(this.currentQuestionIndex);
+        this.startQuestionTimer();
+    }
+    
+    showQuestion(index) {
+        const question = this.selectedQuestions[index];
+        this.questionText.textContent = question.question;
+        this.currentQuestionSpan.textContent = index + 1;
+        
+        this.questionTypeBadge.textContent = question.type === 'truefalse' ? 'Vrai/Faux' : 'QCM';
+        this.questionTypeBadge.className = 'question-type-badge ' + question.type;
+        
+        this.optionsContainer.innerHTML = '';
+        
+        question.options.forEach((option, i) => {
+            const optionElement = document.createElement('button');
+            optionElement.className = 'option';
+            optionElement.textContent = option;
+            optionElement.setAttribute('data-index', i);
+            optionElement.setAttribute('tabindex', '0');
+            
+            if (this.showAnswers && this.userAnswers[index] !== null) {
+                if (i === question.correctAnswer) {
+                    optionElement.classList.add('correct');
+                } else if (i === this.userAnswers[index] && i !== question.correctAnswer) {
+                    optionElement.classList.add('incorrect');
+                }
+                
+                if (this.answerSelected) {
+                    optionElement.disabled = true;
+                }
+            }
+            
+            if (this.userAnswers[index] === i) {
+                optionElement.classList.add('selected');
+            }
+            
+            optionElement.addEventListener('click', () => this.selectOption(i));
+            this.optionsContainer.appendChild(optionElement);
+        });
+        
+        this.updateNavigationButtons();
+    }
+    
+    selectOption(optionIndex) {
+        if (this.timeLeft <= 0) {
+            return;
+        }
+        
+        const timeTaken = this.timePerQuestion - this.timeLeft;
+        this.questionTimes[this.currentQuestionIndex] = timeTaken;
+        
+        this.userAnswers[this.currentQuestionIndex] = optionIndex;
+        this.answerSelected = true; 
+        
+        const options = document.querySelectorAll('.option');
+        options.forEach(option => {
+            option.disabled = true;
+        });
+        
+        this.showAnswers = true;
+        this.showQuestion(this.currentQuestionIndex);
+        this.updateNavigationButtons();
+    }
+    
+    updateNavigationButtons() {
+        this.prevBtn.disabled = this.currentQuestionIndex === 0;
+        
+        if (this.timeLeft <= 10 && !this.answerSelected) {
+            this.nextBtn.disabled = true;
+            this.prevBtn.disabled = true;
+        } else {
+            this.nextBtn.disabled = false;
+            if (this.currentQuestionIndex === 0) {
+                this.prevBtn.disabled = true;
             }
         }
         
-        if (userAnswers[index] === i) {
-            optionElement.classList.add('selected');
+        if (this.currentQuestionIndex === this.selectedQuestions.length - 1) {
+            this.nextBtn.textContent = 'Voir les résultats';
+        } else {
+            this.nextBtn.textContent = 'Suivant';
         }
         
-        optionElement.addEventListener('click', () => selectOption(i));
-        optionsContainer.appendChild(optionElement);
-    });
-    
-    updateNavigationButtons();
-}
-
-function selectOption(optionIndex) {
-    userAnswers[currentQuestionIndex] = optionIndex;
-    
-    const options = document.querySelectorAll('.option');
-    const currentQuestion = selectedQuestions[currentQuestionIndex];
-    
-    options.forEach((option, i) => {
-        option.classList.remove('selected', 'correct', 'incorrect');
-        
-        if (i === optionIndex) {
-            option.classList.add('selected');
-        }
-        
-        if (i === currentQuestion.correctAnswer) {
-            option.classList.add('correct');
-        } else if (i === optionIndex && i !== currentQuestion.correctAnswer) {
-            option.classList.add('incorrect');
-        }
-    });
-    
-    updateNavigationButtons();
-}
-
-function updateNavigationButtons() {
-    prevBtn.disabled = currentQuestionIndex === 0;
-    
-    if (currentQuestionIndex === selectedQuestions.length - 1) {
-        nextBtn.textContent = 'Voir les résultats';
-    } else {
-        nextBtn.textContent = 'Suivant';
+        this.updateProgressBar();
     }
     
-    updateProgressBar();
-}
-
-function updateProgressBar() {
-    const progress = ((currentQuestionIndex + 1) / selectedQuestions.length) * 100;
-    progressBar.style.width = `${progress}%`;
-}
-
-function showPreviousQuestion() {
-    if (currentQuestionIndex > 0) {
-        currentQuestionIndex--;
-        showQuestion(currentQuestionIndex);
+    updateProgressBar() {
+        const progress = ((this.currentQuestionIndex + 1) / this.selectedQuestions.length) * 100;
+        this.progressBar.style.width = `${progress}%`;
     }
-}
-
-function showNextQuestion() {
-    if (currentQuestionIndex < selectedQuestions.length - 1) {
-        currentQuestionIndex++;
-        showQuestion(currentQuestionIndex);
-    } else {
-        calculateScore();
-        showResults();
-    }
-}
-
-function startTimer() {
-    timeLeft = totalTime;
-    updateTimerDisplay();
-    
-    timer = setInterval(() => {
-        timeLeft--;
-        updateTimerDisplay();
         
-        if (timeLeft <= 0) {
-            endQuizTimeUp();
+    showPreviousQuestion() {
+        if (this.currentQuestionIndex > 0) {
+            if (this.questionTimer && this.userAnswers[this.currentQuestionIndex] === null) {
+                const timeTaken = this.timePerQuestion - this.timeLeft;
+                this.questionTimes[this.currentQuestionIndex] = timeTaken;
+            }
+            
+            this.stopQuestionTimer();
+            this.currentQuestionIndex--;
+            this.showAnswers = true;
+            this.answerSelected = this.userAnswers[this.currentQuestionIndex] !== null;
+            this.showQuestion(this.currentQuestionIndex);
+            
+            if (!this.answerSelected) {
+                this.startQuestionTimer();
+            }
+        }
+    }
+    
+    showNextQuestion() {
+        if (this.questionTimer && this.userAnswers[this.currentQuestionIndex] === null) {
+            const timeTaken = this.timePerQuestion - this.timeLeft;
+            this.questionTimes[this.currentQuestionIndex] = timeTaken;
         }
         
-        timerElement.classList.remove('warning', 'danger');
-        if (timeLeft <= 60) { 
-            timerElement.classList.add('danger');
-        } else if (timeLeft <= 180) { 
-            timerElement.classList.add('warning');
+        this.stopQuestionTimer();
+        this.showAnswers = true;
+        
+        if (this.currentQuestionIndex < this.selectedQuestions.length - 1) {
+            this.currentQuestionIndex++;
+            this.answerSelected = this.userAnswers[this.currentQuestionIndex] !== null;
+            this.showQuestion(this.currentQuestionIndex);
+            
+            if (!this.answerSelected) {
+                this.startQuestionTimer();
+            }
+        } else {
+            this.calculateScore();
+            this.showResults();
         }
-    }, 1000);
-}
-
-function updateTimerDisplay() {
-    const minutes = Math.floor(timeLeft / 60);
-    const seconds = timeLeft % 60;
-    
-    timerMinutes.textContent = minutes.toString().padStart(2, '0');
-    timerSeconds.textContent = seconds.toString().padStart(2, '0');
-}
-
-function stopTimer() {
-    if (timer) {
-        clearInterval(timer);
-        timer = null;
-    }
-}
-
-function endQuizTimeUp() {
-    stopTimer();
-    calculateScore();
-    
-    const overlay = document.createElement('div');
-    overlay.className = 'time-up-overlay';
-    overlay.innerHTML = `
-        <div class="time-up-message">
-            <h2>⏰ Temps écoulé !</h2>
-            <p>Le temps imparti pour le quiz est terminé.</p>
-            <div class="time-up-score">${score}/${selectedQuestions.length}</div>
-            <p>Voici vos résultats :</p>
-            <button id="show-results-btn" class="restart-btn">Voir les résultats</button>
-        </div>
-    `;
-    
-    document.body.appendChild(overlay);
-    
-    document.getElementById('show-results-btn').addEventListener('click', () => {
-        overlay.remove();
-        showResults();
-    });
-}
-
-function calculateScore() {
-    score = 0;
-    userAnswers.forEach((answer, index) => {
-        if (answer === selectedQuestions[index].correctAnswer) {
-            score++;
-        }
-    });
-}
-
-function showResults() {
-    stopTimer();
-    hideScreen(quizScreen);
-    showScreen(resultsScreen);
-    
-    const difficulty = getSelectedDifficulty();
-    resultsDescription.textContent = difficultySettings[difficulty].label;
-    
-    finalScore.textContent = `${score}/${selectedQuestions.length}`;
-    const percentage = Math.round((score / selectedQuestions.length) * 100);
-    scorePercentage.textContent = `${percentage}%`;
-    
-    scoreCircle.style.background = `conic-gradient(var(--primary-color) ${percentage}%, #e2e8f0 ${percentage}%)`;
-    
-    if (score === selectedQuestions.length) {
-        scoreMessage.textContent = "🎉 Excellent ! Score parfait !";
-        scoreMessage.style.color = "var(--success-color)";
-    } else if (score >= selectedQuestions.length * 0.8) {
-        scoreMessage.textContent = "👏 Très bon score ! Excellente performance.";
-        scoreMessage.style.color = "var(--success-color)";
-    } else if (score >= selectedQuestions.length * 0.6) {
-        scoreMessage.textContent = "💪 Bon score ! Vous avez de bonnes connaissances.";
-        scoreMessage.style.color = "var(--primary-color)";
-    } else if (score >= selectedQuestions.length * 0.4) {
-        scoreMessage.textContent = "📚 Score correct. Continuez à pratiquer !";
-        scoreMessage.style.color = "var(--warning-color)";
-    } else {
-        scoreMessage.textContent = "🌟 Ne vous découragez pas ! La pratique fait le maître.";
-        scoreMessage.style.color = "var(--error-color)";
     }
     
-    generateFeedback();
-}
-
-function generateFeedback() {
-    feedbackContainer.innerHTML = '<h3>Détail de vos réponses :</h3>';
+    startQuestionTimer() {
+        const savedTime = this.questionTimes[this.currentQuestionIndex];
+        
+        if (savedTime && savedTime > 0) {
+            this.timeLeft = Math.max(1, this.timePerQuestion - savedTime);
+        } else {
+            this.timeLeft = this.timePerQuestion;
+        }
+        
+        this.updateTimerDisplay();
+        this.updateNavigationButtons(); 
+        
+        this.questionTimer = setInterval(() => {
+            this.timeLeft--;
+            this.updateTimerDisplay();
+            this.updateNavigationButtons();
+            
+            if (this.timeLeft <= 0) {
+                this.endQuestionTimeUp();
+            }
+            
+            this.timerElement.classList.remove('warning', 'danger', 'critical');
+            if (this.timeLeft <= 5) {
+                this.timerElement.classList.add('critical');
+                this.nextBtn.disabled = true;
+                this.prevBtn.disabled = true;
+            } else if (this.timeLeft <= 10) {
+                this.timerElement.classList.add('danger');
+            } else if (this.timeLeft <= 20) {
+                this.timerElement.classList.add('warning');
+            }
+        }, 1000);
+    }
     
-    selectedQuestions.forEach((question, index) => {
-        const feedbackItem = document.createElement('div');
-        feedbackItem.className = 'feedback-item';
+    stopQuestionTimer() {
+        if (this.questionTimer) {
+            clearInterval(this.questionTimer);
+            this.questionTimer = null;
+        }
+    }
+    
+    updateTimerDisplay() {
+        this.timerSeconds.textContent = this.timeLeft.toString().padStart(2, '0');
+    }
+    
+    endQuestionTimeUp() {
+        this.stopQuestionTimer();
         
-        const questionElement = document.createElement('div');
-        questionElement.className = 'feedback-question';
-        questionElement.textContent = `${index + 1}. ${question.question}`;
+        if (this.userAnswers[this.currentQuestionIndex] === null) {
+            this.userAnswers[this.currentQuestionIndex] = -1; 
+            this.questionTimes[this.currentQuestionIndex] = this.timePerQuestion; 
+            this.answerSelected = true;
+        }
         
-        const userAnswerElement = document.createElement('div');
-        const isCorrect = userAnswers[index] === question.correctAnswer;
-        const userAnswer = userAnswers[index];
+        this.showAnswers = true;
+        this.showQuestion(this.currentQuestionIndex);
         
-        if (userAnswer !== null) {
-            userAnswerElement.innerHTML = `
-                <div class="feedback-answer">
-                    <span class="${isCorrect ? 'correct-icon' : 'incorrect-icon'}">
-                        ${isCorrect ? '✓' : '✗'}
-                    </span>
-                    <div>
-                        <strong>Votre réponse :</strong> ${question.options[userAnswer]}
-                        ${!isCorrect ? `
+        setTimeout(() => {
+            if (this.currentQuestionIndex < this.selectedQuestions.length - 1) {
+                this.currentQuestionIndex++;
+                this.answerSelected = this.userAnswers[this.currentQuestionIndex] !== null;
+                this.showQuestion(this.currentQuestionIndex);
+                
+                if (!this.answerSelected) {
+                    this.startQuestionTimer();
+                }
+            } else {
+                this.calculateScore();
+                this.showResults();
+            }
+        }, 1500);
+    }
+    
+    calculateScore() {
+        this.score = 0;
+        this.timeBonus = 0;
+        
+        this.userAnswers.forEach((answer, index) => {
+            if (answer === this.selectedQuestions[index].correctAnswer) {
+                this.score++;
+                
+                const timeTaken = this.questionTimes[index];
+                const maxTime = this.timePerQuestion;
+                const timeBonus = Math.max(0, Math.floor((maxTime - timeTaken) / 5));
+                this.timeBonus += timeBonus;
+            }
+        });
+        
+        this.totalScore = this.score * 10 + this.timeBonus;
+    }
+    
+    showResults() {
+        this.stopQuestionTimer();
+        this.hideScreen(this.quizScreen);
+        this.showScreen(this.resultsScreen);
+        
+        const difficulty = this.getSelectedDifficulty();
+        this.resultsDescription.textContent = this.difficultySettings[difficulty].label;
+        
+        this.finalScore.textContent = `${this.score}/${this.selectedQuestions.length}`;
+        const percentage = Math.round((this.score / this.selectedQuestions.length) * 100);
+        this.scorePercentage.textContent = `${percentage}%`;
+        
+        this.scoreCircle.style.background = `conic-gradient(var(--primary-color) ${percentage}%, #e2e8f0 ${percentage}%)`;
+        
+        this.finalScoreValue.textContent = this.score * 10;
+        this.timeBonusElement.textContent = this.timeBonus;
+        this.totalScoreElement.textContent = this.totalScore;
+        
+        if (this.score === this.selectedQuestions.length) {
+            this.scoreMessage.textContent = "🎉 Excellent ! Score parfait !";
+            this.scoreMessage.style.color = "var(--success-color)";
+        } else if (this.score >= this.selectedQuestions.length * 0.8) {
+            this.scoreMessage.textContent = "👏 Très bon score ! Excellente performance.";
+            this.scoreMessage.style.color = "var(--success-color)";
+        } else if (this.score >= this.selectedQuestions.length * 0.6) {
+            this.scoreMessage.textContent = "💪 Bon score ! Vous avez de bonnes connaissances.";
+            this.scoreMessage.style.color = "var(--primary-color)";
+        } else if (this.score >= this.selectedQuestions.length * 0.4) {
+            this.scoreMessage.textContent = "📚 Score correct. Continuez à pratiquer !";
+            this.scoreMessage.style.color = "var(--warning-color)";
+        } else {
+            this.scoreMessage.textContent = "🌟 Ne vous découragez pas ! La pratique fait le maître.";
+            this.scoreMessage.style.color = "var(--error-color)";
+        }
+        
+        this.generateFeedback();
+        this.saveScore();
+    }
+    
+    generateFeedback() {
+        this.feedbackContainer.innerHTML = '<h3>Détail de vos réponses :</h3>';
+        
+        this.selectedQuestions.forEach((question, index) => {
+            const feedbackItem = document.createElement('div');
+            feedbackItem.className = 'feedback-item';
+            
+            const questionElement = document.createElement('div');
+            questionElement.className = 'feedback-question';
+            questionElement.textContent = `${index + 1}. ${question.question}`;
+            
+            const userAnswerElement = document.createElement('div');
+            const isCorrect = this.userAnswers[index] === question.correctAnswer;
+            const userAnswer = this.userAnswers[index];
+            
+            const timeInfo = document.createElement('div');
+            timeInfo.className = 'feedback-time';
+            timeInfo.textContent = `Temps: ${this.questionTimes[index]}s`;
+            
+            if (userAnswer !== null && userAnswer !== -1) {
+                userAnswerElement.innerHTML = `
+                    <div class="feedback-answer">
+                        <span class="${isCorrect ? 'correct-icon' : 'incorrect-icon'}">
+                            ${isCorrect ? '✓' : '✗'}
+                        </span>
+                        <div>
+                            <strong>Votre réponse :</strong> ${question.options[userAnswer]}
+                            ${!isCorrect ? `
+                                <div style="margin-top: 5px;">
+                                    <strong>Bonne réponse :</strong> ${question.options[question.correctAnswer]}
+                                </div>
+                            ` : ''}
+                        </div>
+                    </div>
+                `;
+            } else {
+                userAnswerElement.innerHTML = `
+                    <div class="feedback-answer">
+                        <span class="incorrect-icon">✗</span>
+                        <div>
+                            <strong>Vous n'avez pas répondu à cette question.</strong>
                             <div style="margin-top: 5px;">
                                 <strong>Bonne réponse :</strong> ${question.options[question.correctAnswer]}
                             </div>
-                        ` : ''}
-                    </div>
-                </div>
-            `;
-        } else {
-            userAnswerElement.innerHTML = `
-                <div class="feedback-answer">
-                    <span class="incorrect-icon">✗</span>
-                    <div>
-                        <strong>Vous n'avez pas répondu à cette question.</strong>
-                        <div style="margin-top: 5px;">
-                            <strong>Bonne réponse :</strong> ${question.options[question.correctAnswer]}
                         </div>
                     </div>
-                </div>
-            `;
+                `;
+            }
+            
+            const explanationElement = document.createElement('div');
+            explanationElement.className = 'feedback-explanation';
+            explanationElement.textContent = question.explanation;
+            
+            feedbackItem.appendChild(questionElement);
+            feedbackItem.appendChild(timeInfo);
+            feedbackItem.appendChild(userAnswerElement);
+            feedbackItem.appendChild(explanationElement);
+            this.feedbackContainer.appendChild(feedbackItem);
+        });
+    }
+    
+    saveScore() {
+        const difficulty = this.getSelectedDifficulty();
+        const scoreData = {
+            score: this.totalScore,
+            correctAnswers: this.score,
+            totalQuestions: this.selectedQuestions.length,
+            timeBonus: this.timeBonus,
+            date: new Date().toLocaleDateString('fr-FR'),
+            difficulty: difficulty
+        };
+        
+        let leaderboard = JSON.parse(localStorage.getItem('quizLeaderboard') || '[]');
+        
+        leaderboard.push(scoreData);
+        
+        leaderboard.sort((a, b) => b.score - a.score);
+        leaderboard = leaderboard.slice(0, 10);
+        
+        localStorage.setItem('quizLeaderboard', JSON.stringify(leaderboard));
+        
+        this.loadLeaderboard();
+    }
+    
+    loadLeaderboard() {
+        const leaderboard = JSON.parse(localStorage.getItem('quizLeaderboard') || '[]');
+        
+        if (leaderboard.length === 0) {
+            this.leaderboard.innerHTML = '<p class="no-scores">Aucun score enregistré</p>';
+            return;
         }
         
-        const explanationElement = document.createElement('div');
-        explanationElement.className = 'feedback-explanation';
-        explanationElement.textContent = question.explanation;
+        this.leaderboard.innerHTML = leaderboard.map((score, index) => `
+            <div class="leaderboard-item">
+                <div class="leaderboard-rank">${index + 1}</div>
+                <div class="leaderboard-details">
+                    <div class="leaderboard-score">${score.score} points</div>
+                    <div class="leaderboard-info">${score.correctAnswers}/${score.totalQuestions} - ${score.difficulty} questions</div>
+                </div>
+                <div class="leaderboard-date">${score.date}</div>
+            </div>
+        `).join('');
+    }
+    
+    restartQuiz() {
+        this.stopQuestionTimer();
+        const difficulty = this.getSelectedDifficulty();
+        this.selectedQuestions = this.selectQuestions(difficulty);
+        this.userAnswers = Array(this.selectedQuestions.length).fill(null);
+        this.questionTimes = Array(this.selectedQuestions.length).fill(0);
+        this.currentQuestionIndex = 0;
+        this.score = 0;
+        this.timeBonus = 0;
+        this.totalScore = 0;
+        this.showAnswers = false;
+        this.answerSelected = false;
         
-        feedbackItem.appendChild(questionElement);
-        feedbackItem.appendChild(userAnswerElement);
-        feedbackItem.appendChild(explanationElement);
-        feedbackContainer.appendChild(feedbackItem);
-    });
-}
-
-function restartQuiz() {
-    stopTimer();
-    const difficulty = getSelectedDifficulty();
-    selectedQuestions = selectQuestions(difficulty);
-    userAnswers = Array(selectedQuestions.length).fill(null);
-    currentQuestionIndex = 0;
-    score = 0;
+        this.hideScreen(this.resultsScreen);
+        this.showScreen(this.quizScreen);
+        this.totalQuestionsSpan.textContent = this.selectedQuestions.length;
+        this.showQuestion(this.currentQuestionIndex);
+        this.startQuestionTimer();
+    }
     
-    hideScreen(resultsScreen);
-    showScreen(quizScreen);
-    totalQuestionsSpan.textContent = selectedQuestions.length;
-    showQuestion(currentQuestionIndex);
-    startTimer();
-}
-
-function goToHome() {
-    stopTimer();
-    currentQuestionIndex = 0;
-    userAnswers = [];
-    selectedQuestions = [];
-    score = 0;
+    goToHome() {
+        this.stopQuestionTimer();
+        this.currentQuestionIndex = 0;
+        this.userAnswers = [];
+        this.selectedQuestions = [];
+        this.score = 0;
+        this.timeBonus = 0;
+        this.totalScore = 0;
+        this.showAnswers = false;
+        this.answerSelected = false;
+        
+        this.hideScreen(this.resultsScreen);
+        this.showScreen(this.homeScreen);
+    }
     
-    hideScreen(resultsScreen);
-    showScreen(homeScreen);
-}
-
-function showScreen(screen) {
-    document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
-    screen.classList.add('active');
-    screen.classList.add('fade-in');
-}
-
-function hideScreen(screen) {
-    screen.classList.remove('active');
-}
-
-function handleKeyboardNavigation(event) {
-    if (!quizScreen.classList.contains('active')) return;
+    showScreen(screen) {
+        document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+        screen.classList.add('active');
+        screen.classList.add('fade-in');
+    }
     
-    switch(event.key) {
-        case 'ArrowLeft':
-            if (!prevBtn.disabled) showPreviousQuestion();
-            break;
-        case 'ArrowRight':
-        case 'Enter':
-            if (!nextBtn.disabled) showNextQuestion();
-            break;
-        case '1':
-        case '2':
-        case '3':
-        case '4':
-            const optionIndex = parseInt(event.key) - 1;
-            if (optionIndex >= 0 && optionIndex < 4) {
-                selectOption(optionIndex);
-            }
-            break;
+    hideScreen(screen) {
+        screen.classList.remove('active');
+    }
+    
+    handleKeyboardNavigation(event) {
+        if (!this.quizScreen.classList.contains('active')) return;
+        
+        switch(event.key) {
+            case 'ArrowLeft':
+                if (!this.prevBtn.disabled) this.showPreviousQuestion();
+                break;
+            case 'ArrowRight':
+            case 'Enter':
+                if (!this.nextBtn.disabled) this.showNextQuestion();
+                break;
+            case '1':
+            case '2':
+            case '3':
+            case '4':
+                const optionIndex = parseInt(event.key) - 1;
+                if (optionIndex >= 0 && optionIndex < 4 && !this.answerSelected) {
+                    this.selectOption(optionIndex);
+                }
+                break;
+        }
     }
 }
 
-document.addEventListener('DOMContentLoaded', initQuiz);
+document.addEventListener('DOMContentLoaded', () => {
+    new QuizManager();
+});
