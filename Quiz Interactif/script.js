@@ -410,6 +410,9 @@ class QuizManager {
             '20': { timePerQuestion: 30, label: 'Expert (20 questions - 30s par question)' }
         };
         
+        this.themeToggle = document.getElementById('theme-toggle');
+        this.themeIcon = this.themeToggle.querySelector('.theme-icon');
+        
         this.init();
     }
     
@@ -424,6 +427,30 @@ class QuizManager {
         
         this.initDifficultyOptions();
         this.loadLeaderboard();
+
+        this.themeToggle.addEventListener('click', () => this.toggleTheme());
+        this.loadTheme();
+    }
+    
+    loadTheme() {
+        const savedTheme = localStorage.getItem('quiz-theme') || 'light';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+        this.updateThemeIcon(savedTheme);
+    }
+    
+    toggleTheme() {
+        const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
+        const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+        
+        document.documentElement.setAttribute('data-theme', newTheme);
+        localStorage.setItem('quiz-theme', newTheme);
+        this.updateThemeIcon(newTheme);
+    }
+    
+    updateThemeIcon(theme) {
+        this.themeIcon.textContent = theme === 'light' ? '🌙' : '☀️';
+        this.themeToggle.setAttribute('aria-label', 
+            theme === 'light' ? 'Activer le mode sombre' : 'Activer le mode clair');
     }
     
     initDifficultyOptions() {
